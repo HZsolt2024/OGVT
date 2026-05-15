@@ -1,0 +1,349 @@
+[gd_scene format=3 uid="uid://bu0504hmgd5vw"]
+
+[ext_resource type="Texture2D" uid="uid://wwbwyo86y50e" path="res://assets/Új projekt.png" id="1_7jktm"]
+[ext_resource type="Script" uid="uid://bor7wucgyv8vx" path="res://main.gd" id="1_eow3j"]
+[ext_resource type="Texture2D" uid="uid://bll2f60hx4fi7" path="res://assets/drone.png" id="2_feb5d"]
+[ext_resource type="Texture2D" uid="uid://ckhe6ckr0mgx3" path="res://assets/sun.png" id="2_ryrav"]
+[ext_resource type="Texture2D" uid="uid://bm0xbm4ltr0x4" path="res://assets/battery_full.png" id="4_fc0e3"]
+[ext_resource type="PackedScene" uid="uid://bcevi255us0my" path="res://lufballon.tscn" id="5_7jktm"]
+[ext_resource type="Texture2D" uid="uid://35ypgutsug26" path="res://assets/battery_3.png" id="7_vef74"]
+[ext_resource type="Texture2D" uid="uid://bu7v824dyt8j8" path="res://assets/battery_2.png" id="8_hve3p"]
+[ext_resource type="Texture2D" uid="uid://b2yuynxviywro" path="res://assets/battery_1.png" id="9_mfdv2"]
+
+[sub_resource type="Animation" id="Animation_eow3j"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Clouds:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(320.50003, 200)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Clouds2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1123, 200)]
+}
+
+[sub_resource type="Animation" id="Animation_j5wjh"]
+resource_name = "felhozes"
+length = 3.0666666
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Clouds:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3.0666666),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(320.50003, 200), Vector2(-477.525, 200)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Clouds2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3.0666666),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1123, 200), Vector2(323.475, 200)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vef74"]
+_data = {
+&"RESET": SubResource("Animation_eow3j"),
+&"felhozes": SubResource("Animation_j5wjh")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ryrav"]
+size = Vector2(57, 29)
+
+[sub_resource type="Animation" id="Animation_ryrav"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("lufballon:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(754, 66)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("lufballon2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(754, 198)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("lufballon3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(752, 322)]
+}
+
+[sub_resource type="Animation" id="Animation_vef74"]
+resource_name = "lufizas"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("lufballon:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(754, 66), Vector2(-117.845, 66)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("lufballon2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(754, 198), Vector2(-117.84, 198)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("lufballon3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(752, 322), Vector2(-119, 322)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hve3p"]
+_data = {
+&"RESET": SubResource("Animation_ryrav"),
+&"lufizas": SubResource("Animation_vef74")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iotsf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_mfdv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hve3p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vef74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_fc0e3")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="game" type="Node2D" unique_id=1725108950]
+script = ExtResource("1_eow3j")
+
+[node name="Background" type="Node2D" parent="." unique_id=308401927]
+
+[node name="ColorRect" type="ColorRect" parent="Background" unique_id=1822656839]
+offset_left = -92.0
+offset_top = -54.0
+offset_right = 730.0
+offset_bottom = 416.0
+color = Color(0.17254902, 0.6745098, 1, 1)
+
+[node name="Clouds" type="Sprite2D" parent="Background" unique_id=1525995927]
+texture_filter = 1
+position = Vector2(320.50003, 200)
+scale = Vector2(1.2484375, 1)
+texture = ExtResource("1_7jktm")
+
+[node name="ColorRect2" type="ColorRect" parent="Background" unique_id=2042094851]
+offset_left = -95.0
+offset_top = -57.0
+offset_right = 731.0
+color = Color(0.36, 0.36, 0.36, 1)
+
+[node name="Sun" type="Sprite2D" parent="Background" unique_id=656925506]
+position = Vector2(679, 46)
+texture = ExtResource("2_ryrav")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Background" unique_id=953663632]
+libraries/ = SubResource("AnimationLibrary_vef74")
+autoplay = &"felhozes"
+
+[node name="Clouds2" type="Sprite2D" parent="Background" unique_id=909576756]
+texture_filter = 1
+position = Vector2(1123, 200)
+scale = Vector2(1.24, 1)
+texture = ExtResource("1_7jktm")
+
+[node name="ColorRect3" type="ColorRect" parent="Background" unique_id=1989446946]
+offset_left = -92.0
+offset_top = 362.0
+offset_right = 732.0
+offset_bottom = 417.0
+color = Color(0.36078432, 0.36078432, 0.36078432, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=562652590]
+position = Vector2(320, 180)
+zoom = Vector2(0.8, 0.8)
+
+[node name="lufik" type="Node2D" parent="." unique_id=1257485630]
+
+[node name="lufballon" parent="lufik" unique_id=1343325946 instance=ExtResource("5_7jktm")]
+texture_filter = 1
+position = Vector2(754, 66)
+lufiID = 1
+
+[node name="lufballon2" parent="lufik" unique_id=1251907224 instance=ExtResource("5_7jktm")]
+position = Vector2(754, 198)
+lufiID = 2
+
+[node name="lufballon3" parent="lufik" unique_id=917421583 instance=ExtResource("5_7jktm")]
+texture_filter = 1
+position = Vector2(752, 322)
+lufiID = 3
+
+[node name="Dron" type="Area2D" parent="." unique_id=273464489]
+position = Vector2(192, 191)
+
+[node name="Sprite2D" type="Sprite2D" parent="Dron" unique_id=2038423065]
+texture_filter = 1
+position = Vector2(-6, -5)
+texture = ExtResource("2_feb5d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dron" unique_id=1437565482]
+position = Vector2(1, 1)
+shape = SubResource("RectangleShape2D_ryrav")
+
+[node name="Timer" type="Timer" parent="." unique_id=23999500]
+wait_time = 3.0
+autostart = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1753207425]
+root_node = NodePath("../lufik")
+libraries/ = SubResource("AnimationLibrary_hve3p")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=859106032]
+
+[node name="Kerdes" type="Label" parent="Node2D" unique_id=1257690518]
+offset_left = -78.0
+offset_top = -44.0
+offset_right = 717.0
+offset_bottom = -2.0
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="valasz1" type="Label" parent="Node2D" unique_id=1545402101]
+offset_left = 319.0
+offset_top = 34.0
+offset_right = 693.0
+offset_bottom = 82.0
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+
+[node name="valasz2" type="Label" parent="Node2D" unique_id=1924852540]
+offset_left = 320.0
+offset_top = 160.0
+offset_right = 712.0
+offset_bottom = 204.0
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+
+[node name="valasz3" type="Label" parent="Node2D" unique_id=870481175]
+offset_left = 323.0
+offset_top = 296.0
+offset_right = 693.0
+offset_bottom = 338.0
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 2
+
+[node name="Score" type="Label" parent="Node2D" unique_id=488749870]
+offset_left = 666.0
+offset_top = 23.0
+offset_right = 695.0
+offset_bottom = 65.0
+theme_override_font_sizes/font_size = 25
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="gameOver" type="Label" parent="Node2D" unique_id=308585030]
+visible = false
+offset_left = 72.0
+offset_top = 2.0
+offset_right = 545.0
+offset_bottom = 89.0
+theme_override_font_sizes/font_size = 63
+text = "GAME OVER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FinalScore" type="Label" parent="Node2D" unique_id=1259739790]
+offset_left = 151.0
+offset_top = 289.0
+offset_right = 442.0
+offset_bottom = 340.0
+theme_override_font_sizes/font_size = 29
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="battery" type="AnimatedSprite2D" parent="." unique_id=922985228]
+texture_filter = 1
+position = Vector2(-34.00006, 60)
+scale = Vector2(3.434896, 3.2643232)
+sprite_frames = SubResource("SpriteFrames_iotsf")
+frame = 3
+
+[node name="restart" type="Button" parent="." unique_id=927510098]
+visible = false
+offset_left = 278.0
+offset_top = 164.0
+offset_right = 358.0
+offset_bottom = 197.0
+text = "Új játék"
+
+[connection signal="area_entered" from="Dron" to="." method="_on_dron_area_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="button_up" from="restart" to="." method="_on_restart_button_up"]

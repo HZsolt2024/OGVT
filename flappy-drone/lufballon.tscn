@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bcevi255us0my"]
+
+[ext_resource type="Texture2D" uid="uid://bcc26df7qpmcw" path="res://assets/lufi.png" id="1_a81t6"]
+[ext_resource type="Script" uid="uid://bgfikqa0vthth" path="res://lufballon.gd" id="1_fd6ap"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fd6ap"]
+radius = 14.0
+height = 122.0
+
+[node name="lufballon" type="Node2D" unique_id=1343325946]
+script = ExtResource("1_fd6ap")
+
+[node name="Lufi" type="Sprite2D" parent="." unique_id=1485257178]
+texture_filter = 1
+position = Vector2(-1.2499967, 0.74999714)
+scale = Vector2(2.721, 3)
+texture = ExtResource("1_a81t6")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=402330256]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1072134390]
+position = Vector2(2, -11)
+shape = SubResource("CapsuleShape2D_fd6ap")
